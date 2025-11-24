@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>my-project</title>
+  <!-- <link rel="stylesheet" href="index.css"> -->
+  <link rel="stylesheet" href="src/style.css">
+  <link rel="stylesheet" href="src/all.min.css">
+</head>
+
+<body>
+  <!-- http://localhost:5173/ -->
+
+
+  <header
+    class=" lg:h-20  h-30 flex pr-6 pl-6 shadow shadow-black justify-between flex-wrap flex-col sm:flex-row align-bottom pt-4 pb-4 bg-blue-950 w-full">
+    <div class="logo text-2xl font-bold justify-between self-center text-center text-white uppercase">timesprayer</div>
+
+    <form action="" class="self-center w-full max-w-lg flex flex-row  gap-2 ">
+      <!-- <i class="fa-solid fa-magnifying-glass"></i> -->
+      <!-- <i class="fa-solid fa-magnifying-glass-location text-white top-7px text-3xl absolute"></i> -->
+      <input id="search-contry" type="search"
+        class="form-input  rounded-sm px-4 py-2 outline-0 text-white border-2 bg-white-100 w-full "
+        placeholder="Name your place" name="" id="" list="citys">
+      <datalist id="citys">
+        <option value=""></option>
+      </datalist>
+      <button id="btn" type="submit">Change</button>
+    </form>
+
+
+  </header>
+  <div
+    class=" mx-4  text-md rounded-2xl flex  shadow-sm drop-shadow-2xl shadow-black p-4 flex-row w-auto justify-between align-middle content-center mt-5  ">
+
+    <div class="location  flex  flex-row w-auto   ">
+
+    </div>
+    <div class="timing flex gap-1 content-center align-middle w-30">
+      <h4 class="font-bold self-center text-lg">Time: </h4>
+      <span class="houre self-center font-bold"> </span>
+      <span class="minute self-center font-bold"></span>
+      <span class="second self-center font-bold"></span>
+
+    </div>
+
+
+
+
+
+
+  </div>
+  <div
+    class="  flex  flex-col  mx-4  text-md rounded-2xl  shadow-sm drop-shadow-2xl shadow-black p-4  justify-center align-middle mt-5 ">
+    <h2 class="mb-5 current-prayer text-3xl  font-bold  text-center w-auto"></h2>
+    <div class="timar text-3xl self-center text-white bg-blue-950 p-1 text-center w-50 rounded-xl ">
+      <span class="houre-timar">11:</span>
+      <span class="minute-timar">11:</span>
+      <span class="second-timar">11</span>
+
+
+    </div>
+  </div>
+
+  <div class="w-full flex justify-center mt-5">
+
+
+    <div class="container p-2 salwat w-auto mt-5 grid grid-cols-3 sm:grid-cols-5 md:grid-cols-6 gap-5">
+
+
+
+
+
+
+    </div>
+  </div>
+
+
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+
+</html>
