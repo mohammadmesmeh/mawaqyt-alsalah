@@ -97,16 +97,11 @@ function timar() {
   // console.log(( ) /60/60/24  );
   let diff = prayerTime.getTime() - newTime.getTime();
 
-  // let prayerHoure =+arrCurrentPrayerTime[0];
-  // let prayerMinute =+arrCurrentPrayerTime[1].split(" ")[0];
   let houreOfTimar = Math.floor(diff / (1000 * 60 * 60));
   if (houreOfTimar < 0) houreOfTimar *= -1;
   let minuteOfTimar = Math.floor((diff % (1000 * 60 * 60)) / (1000 * 60));
   if (minuteOfTimar < 0) minuteOfTimar *= -1;
   let secondsOfTimar = Math.floor((diff % (1000 * 60)) / 1000);
-  // let houreOfTimar =houre - prayerHoure;
-
-  // let minuteOfTimar = minute - prayerMinute;
 
 
   if (timarInterval !== null) {
@@ -217,6 +212,8 @@ function getAlathan() {
       myTimingsArr = ["Fajr", "Sunrise", "Dhuhr", "Asr", "Maghrib", "Isha"]
 
       let myPrayer = [];
+      console.log(myResponseArr.timings);
+      console.log(Object.entries(myResponseArr.timings));
 
 
 
